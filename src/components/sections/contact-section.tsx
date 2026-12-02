@@ -1,4 +1,4 @@
-import { ArrowDownRight, ArrowUpRight, Mail, Sparkles } from "lucide-react";
+import { ArrowDownRight, ArrowUpRight, Mail, MessageCircle, Sparkles } from "lucide-react";
 
 export default function ContactSection() {
   return (
@@ -70,23 +70,35 @@ export default function ContactSection() {
           </div>
         </div>
 
-      <a
-  href="mailto:ashanmirofficial@gmail.com"
-  className="group inline-flex min-h-16 w-fit items-center gap-6 rounded-full border border-[var(--border)] bg-[var(--background)] py-2 pl-7 pr-2 text-sm font-medium text-[var(--navy)] shadow-[0_8px_28px_rgba(23,34,54,0.07)] transition-all duration-300 hover:-translate-y-1 hover:border-[var(--electric-blue)]/30 hover:shadow-[0_14px_36px_rgba(23,34,54,0.12)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--electric-blue)] focus-visible:ring-offset-4"
->
-  <span className="flex items-center gap-3">
-    <Mail
-      size={17}
-      strokeWidth={1.8}
-      className="text-[var(--electric-blue)]"
-    />
-    Start a Conversation
-  </span>
+      <div className="flex flex-wrap items-center gap-4">
+        <a
+          href="mailto:ashan.work.business@gmail.com"
+          className="group inline-flex min-h-16 w-fit items-center gap-6 rounded-full border border-[var(--border)] bg-[var(--background)] py-2 pl-7 pr-2 text-sm font-medium text-[var(--navy)] shadow-[0_8px_28px_rgba(23,34,54,0.07)] transition-all duration-300 hover:-translate-y-1 hover:border-[var(--electric-blue)]/30 hover:shadow-[0_14px_36px_rgba(23,34,54,0.12)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--electric-blue)] focus-visible:ring-offset-4"
+        >
+          <span className="flex items-center gap-3">
+            <Mail
+              size={17}
+              strokeWidth={1.8}
+              className="text-[var(--electric-blue)]"
+            />
+            Start a Conversation
+          </span>
 
-  <span className="grid size-12 place-items-center rounded-full bg-[var(--electric-blue)] text-white shadow-[0_4px_12px_rgba(0,82,255,0.2)] transition-all duration-300 group-hover:rotate-45 group-hover:shadow-[0_6px_18px_rgba(0,82,255,0.3)]">
-    <ArrowUpRight size={22} strokeWidth={1.8} />
-  </span>
-</a>
+          <span className="grid size-12 place-items-center rounded-full bg-[var(--electric-blue)] text-white shadow-[0_4px_12px_rgba(0,82,255,0.2)] transition-all duration-300 group-hover:rotate-45 group-hover:shadow-[0_6px_18px_rgba(0,82,255,0.3)]">
+            <ArrowUpRight size={22} strokeWidth={1.8} />
+          </span>
+        </a>
+
+        <a
+          href="https://wa.me/923190799711"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="group inline-flex min-h-16 w-fit items-center gap-4 rounded-full border border-[var(--border)] bg-[var(--background)] px-6 py-2 text-sm font-medium text-[var(--navy)] transition-all duration-300 hover:-translate-y-1 hover:border-[var(--electric-blue)]/30"
+        >
+          <MessageCircle size={17} strokeWidth={1.8} className="text-[var(--electric-blue)]" />
+          WhatsApp: 03190799711
+        </a>
+      </div>
       </div>
 
       {/* Bottom signature */}
@@ -98,18 +110,31 @@ export default function ContactSection() {
           />
 
           <p className="text-xs leading-6 tracking-wide text-[var(--muted)]">
-            Thoughtful engineering. Creative solutions. Continuous growth.
+            Thoughtful engineering. Practical innovation. Continuous growth.
           </p>
         </div>
 
-        <a
-          href="mailto:ashanmirofficial@gmail.com"
-          className="group w-fit text-xs font-medium text-[var(--navy)] transition-colors hover:text-[var(--electric-blue)]"
-        >
-          <span className="border-b border-[var(--border)] pb-1 transition-colors group-hover:border-[var(--electric-blue)]">
-            ashanmirofficial@gmail.com
-          </span>
-        </a>
+        <div className="flex flex-wrap items-center gap-5">
+          <a
+            href="https://wa.me/923190799711"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="group w-fit text-xs font-medium text-[var(--navy)] transition-colors hover:text-[var(--electric-blue)]"
+          >
+            <span className="border-b border-[var(--border)] pb-1 transition-colors group-hover:border-[var(--electric-blue)]">
+              03190799711
+            </span>
+          </a>
+
+          <a
+            href="mailto:ashan.work.business@gmail.com"
+            className="group w-fit text-xs font-medium text-[var(--navy)] transition-colors hover:text-[var(--electric-blue)]"
+          >
+            <span className="border-b border-[var(--border)] pb-1 transition-colors group-hover:border-[var(--electric-blue)]">
+              ashan.work.business@gmail.com
+            </span>
+          </a>
+        </div>
       </div>
     </section>
   );

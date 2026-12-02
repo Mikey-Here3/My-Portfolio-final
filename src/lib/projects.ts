@@ -3,6 +3,8 @@ import {
   BookOpen,
   Smartphone,
   Globe2,
+  Monitor,
+  Layers,
   CarFront,
   BriefcaseBusiness,
   Palette,
@@ -101,7 +103,7 @@ liveUrl: "https://studyhouse.online",    githubUrl: "https://github.com/Mikey-He
     coverTitle: "WESSMAA",
     coverSubtitle: "Digital experiences with purpose.",
     image: "",
-    liveUrl: "",
+    liveUrl: "https://wessmaa.com/",
     githubUrl: "",
     challenge:
       "Presenting multiple business services through a coherent and engaging digital experience. Add the specific design and development challenges here.",
@@ -120,6 +122,78 @@ liveUrl: "https://studyhouse.online",    githubUrl: "https://github.com/Mikey-He
   },
   {
     number: "04",
+    slug: "karobarix",
+    name: "KAROBARIX",
+    category: "Desktop Application / Python",
+    group: "Development",
+    description:
+      "An enterprise retail and business management desktop application built with Python, featuring Point of Sale, smart inventory, ledger & finance, and Ed25519 license entitlement.",
+    purpose:
+      "Delivering a commercial-grade Windows retail suite with per-workstation device activation, offline reserve protection, and unified store operations.",
+    technologies: [
+      "Python",
+      "Desktop UI",
+      "SQLite / Local DB",
+      "Ed25519 Licensing",
+      "Windows Installer",
+    ],
+    icon: Monitor,
+    theme: "karobarix",
+    coverTitle: "KAROBARIX",
+    coverSubtitle: "Enterprise Retail & Business Management.",
+    image: "/images/projects/karobarix/karobarix-dashboard.jpg",
+    liveUrl: "https://4rth-axis.vercel.app/",
+    githubUrl: "",
+    challenge:
+      "Building a reliable commercial desktop application in Python that preserves local business databases across updates while enforcing secure per-workstation licensing and offline grace periods.",
+    solution:
+      "Designed a modular desktop architecture with a dedicated Setup Wizard, Customer Account Sign-In, Ed25519 cryptographic license validation, and a 10-day offline reserve mode.",
+    implementation: [
+      "Point of Sale, Sales & Invoices, Purchases, and Returns",
+      "Smart Inventory, Categories, Brands, and Product Management",
+      "Ledger, Expenses, Finance, Daily Closing, and Business Reports",
+      "Ed25519 license entitlement & per-workstation device activation",
+    ],
+    journey:
+      "Built as a flagship commercial product under 4RTH AXIS, covering everything from desktop UI ergonomics and financial workflows to signed installers and licensing.",
+    learning:
+      "Python desktop application architecture, cryptographic licensing, local database persistence across updates, and retail ERP workflows.",
+  },
+  {
+    number: "05",
+    slug: "4rth-axis",
+    name: "4RTH AXIS",
+    category: "Software Platform / Web",
+    group: "Development",
+    description:
+      "A technology and software platform powering commercial desktop products, centralized licensing, subscription management, and modern digital solutions.",
+    purpose:
+      "Serving as the central web hub and licensing authority for products like KAROBARIX and custom enterprise software.",
+    technologies: ["Next.js", "React", "TypeScript", "Tailwind CSS", "Vercel"],
+    icon: Layers,
+    theme: "axis",
+    coverTitle: "4RTH AXIS",
+    coverSubtitle: "Engineering commercial software systems.",
+    image: "",
+    liveUrl: "https://4rth-axis.vercel.app/",
+    githubUrl: "",
+    challenge:
+      "Creating a cohesive digital presence and management platform that communicates product reliability while supporting commercial software distribution and licensing.",
+    solution:
+      "Built a clean, fast web platform deployed on Vercel to showcase flagship software products, manage subscriptions, and anchor the 4RTH AXIS product ecosystem.",
+    implementation: [
+      "Product ecosystem showcase and positioning",
+      "Centralized licensing & device transfer portal",
+      "Responsive modern web architecture",
+      "Fast edge deployment on Vercel",
+    ],
+    journey:
+      "Developed as the umbrella platform for commercial software products, bridging web infrastructure with desktop software distribution.",
+    learning:
+      "Product-led web architecture, SaaS/desktop ecosystem integration, and commercial software positioning.",
+  },
+  {
+    number: "06",
     slug: "mir-balaj",
     name: "Mir Balaj",
     category: "Transportation / Business Platform",
@@ -134,7 +208,7 @@ liveUrl: "https://studyhouse.online",    githubUrl: "https://github.com/Mikey-He
     coverTitle: "MIR BALAJ",
     coverSubtitle: "Move with confidence.",
     image: "",
-    liveUrl: "",
+    liveUrl: "https://wessmaa.com/",
     githubUrl: "",
     challenge:
       "Structuring transportation bookings and provider operations across different service types. Add the specific product and technical challenges here.",
@@ -152,7 +226,7 @@ liveUrl: "https://studyhouse.online",    githubUrl: "https://github.com/Mikey-He
       "Marketplace architecture, business rules, booking processes and service operations.",
   },
   {
-    number: "05",
+    number: "07",
     slug: "ikko-hr-desk",
     name: "IKKO HR Desk",
     category: "HRTech / Mobile Application",
@@ -167,7 +241,7 @@ liveUrl: "https://studyhouse.online",    githubUrl: "https://github.com/Mikey-He
     coverTitle: "IKKO",
     coverSubtitle: "A smarter employee workspace.",
     image: "",
-    liveUrl: "",
+    liveUrl: "https://wessmaa.com/",
     githubUrl: "",
     challenge:
       "Designing an employee experience around attendance, identity verification and essential HR information. Add the specific technical challenges encountered here.",
@@ -185,7 +259,7 @@ liveUrl: "https://studyhouse.online",    githubUrl: "https://github.com/Mikey-He
       "React Native, Expo, authentication flows and mobile product architecture.",
   },
   {
-    number: "06",
+    number: "08",
     slug: "tavrixa",
     name: "TAVRIXA",
     category: "Digital Agency / Business Branding",
@@ -204,7 +278,7 @@ liveUrl: "https://studyhouse.online",    githubUrl: "https://github.com/Mikey-He
     coverTitle: "TAVRIXA",
     coverSubtitle: "Ideas into digital impact.",
     image: "",
-    liveUrl: "",
+    liveUrl: "https://wessmaa.com/",
     githubUrl: "",
     challenge:
       "Positioning a multi-service digital solutions brand with a clear identity and understandable service structure.",
@@ -222,7 +296,7 @@ liveUrl: "https://studyhouse.online",    githubUrl: "https://github.com/Mikey-He
       "Brand development, business strategy and service presentation.",
   },
   {
-    number: "07",
+    number: "09",
     slug: "smart-contract-security",
     name: "Smart Contract Security Research",
     category: "Cybersecurity / Academic Research",
@@ -241,7 +315,7 @@ liveUrl: "https://studyhouse.online",    githubUrl: "https://github.com/Mikey-He
     coverTitle: "SECURITY",
     coverSubtitle: "Exploring smart contract vulnerabilities.",
     image: "",
-    liveUrl: "",
+    liveUrl: "https://wessmaa.com/",
     githubUrl: "",
     challenge:
       "Understanding smart contract vulnerability patterns and identifying relevant research datasets. Add the specific research questions and obstacles here.",
@@ -259,7 +333,7 @@ liveUrl: "https://studyhouse.online",    githubUrl: "https://github.com/Mikey-He
       "Literature review, dataset analysis and cybersecurity research practices.",
   },
   {
-    number: "08",
+    number: "10",
     slug: "ai-content-creation",
     name: "AI-Powered Content Creation",
     category: "Generative Media / AI",
@@ -279,7 +353,7 @@ liveUrl: "https://studyhouse.online",    githubUrl: "https://github.com/Mikey-He
     coverTitle: "IMAGINE.",
     coverSubtitle: "Creative ideas, generated with AI.",
     image: "",
-    liveUrl: "",
+    liveUrl: "https://wessmaa.com/",
     githubUrl: "",
     challenge:
       "Translating creative concepts into consistent visual stories and short-form content. Add specific production challenges here.",
@@ -297,7 +371,7 @@ liveUrl: "https://studyhouse.online",    githubUrl: "https://github.com/Mikey-He
       "Prompt engineering, visual storytelling and generative media workflows.",
   },
   {
-    number: "09",
+    number: "11",
     slug: "free-fire-creator",
     name: "Free Fire Creator Initiative",
     category: "Gaming / Social Media",
@@ -317,7 +391,7 @@ liveUrl: "https://studyhouse.online",    githubUrl: "https://github.com/Mikey-He
     coverTitle: "PLAY.",
     coverSubtitle: "Create. Share. Connect.",
     image: "",
-    liveUrl: "",
+    liveUrl: "https://wessmaa.com/",
     githubUrl: "",
     challenge:
       "Building a recognizable gaming content identity across multiple platforms. Add specific content and audience-growth challenges here.",

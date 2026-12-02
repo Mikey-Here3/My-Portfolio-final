@@ -1,56 +1,26 @@
+import Image from "next/image";
+import Link from "next/link";
 import {
   ArrowRight,
   ArrowUp,
   ArrowUpRight,
   Code2,
   Mail,
+  MessageCircle,
   Sparkles,
 } from "lucide-react";
+import { projects } from "@/lib/projects";
 
-const footerProjects = [
-  {
-    number: "01",
-    name: "Web Experiences",
-    category: "Frontend",
-    image: "/images/project-01.jpg",
-    alt: "Web development project preview",
-  },
-  {
-    number: "02",
-    name: "Digital Products",
-    category: "Full Stack",
-    image: "/images/project-02.jpg",
-    alt: "Digital product project preview",
-  },
-  {
-    number: "03",
-    name: "Creative Interfaces",
-    category: "UI / UX",
-    image: "/images/project-03.jpg",
-    alt: "Creative interface project preview",
-  },
-  {
-    number: "04",
-    name: "Interactive Builds",
-    category: "Experiments",
-    image: "/images/project-04.jpg",
-    alt: "Interactive project preview",
-  },
-  {
-    number: "05",
-    name: "Modern Applications",
-    category: "Development",
-    image: "/images/project-05.jpg",
-    alt: "Application project preview",
-  },
-  {
-    number: "06",
-    name: "Ideas in Progress",
-    category: "Exploration",
-    image: "/images/project-06.jpg",
-    alt: "Creative development experiment preview",
-  },
-];
+const footerProjects = projects.slice(0, 6);
+
+const footerThemes: Record<string, string> = {
+  study: "from-[#dce8f8] to-[#b9c9e6]",
+  kaam: "from-[#e7ddff] to-[#c8b9f2]",
+  wessmaa: "from-[#d8e9e2] to-[#a8c8ba]",
+  karobarix: "from-[#fde8dc] to-[#f4b998]",
+  axis: "from-[#dce3f5] to-[#9fb3e6]",
+  mir: "from-[#e5e0d5] to-[#c8bba5]",
+};
 
 const navigationLinks = [
   { label: "About", href: "#about" },
@@ -62,13 +32,18 @@ const navigationLinks = [
 const socialLinks = [
   {
     label: "GitHub",
-    href: "https://github.com/YOUR_USERNAME",
+    href: "https://github.com/Mikey-Here3",
     symbol: "GH",
   },
   {
     label: "LinkedIn",
-    href: "https://www.linkedin.com/in/YOUR_USERNAME",
+    href: "https://www.linkedin.com/in/ashan-mir/",
     symbol: "in",
+  },
+  {
+    label: "WhatsApp",
+    href: "https://wa.me/923190799711",
+    symbol: "WA",
   },
 ];
 
@@ -104,46 +79,62 @@ export default function FooterSection() {
         </div>
 
         <div className="grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-6">
-          {footerProjects.map((project) => (
-            <a
-              key={project.number}
-              href="#projects"
-              className="group relative aspect-[1.15/1] overflow-hidden rounded-xl border border-[var(--border)] bg-[var(--navy)]/[0.03] sm:aspect-[1.05/1]"
-            >
-              {/* Project thumbnail */}
-              <img
-                src={project.image}
-                alt={project.alt}
-                loading="lazy"
-                className="absolute inset-0 h-full w-full object-cover transition-transform duration-700 group-hover:scale-110"
-              />
+          {footerProjects.map((project) => {
+            const Icon = project.icon;
+            const gradient = footerThemes[project.theme] ?? "from-[#e5e1d8] to-[#c9c1b4]";
 
-              {/* Image overlay */}
-              <div className="absolute inset-0 bg-gradient-to-t from-[var(--navy)]/90 via-[var(--navy)]/15 to-transparent opacity-80 transition-opacity duration-300 group-hover:opacity-100" />
+            return (
+              <Link
+                key={project.slug}
+                href={`/projects/${project.slug}`}
+                className="group relative aspect-[1.15/1] overflow-hidden rounded-xl border border-[var(--border)] bg-[var(--navy)]/[0.03] sm:aspect-[1.05/1]"
+              >
+                {/* Project thumbnail */}
+                <div
+                  className={`absolute inset-0 bg-gradient-to-br ${gradient} transition-transform duration-700 group-hover:scale-110`}
+                >
+                  {project.image ? (
+                    <Image
+                      src={project.image}
+                      alt={`${project.name} project preview`}
+                      fill
+                      sizes="(max-width: 640px) 50vw, (max-width: 1024px) 33vw, 16vw"
+                      className="object-cover object-center"
+                    />
+                  ) : (
+                    <div className="flex h-full w-full items-center justify-center">
+                      <Icon className="size-10 text-[var(--navy)]/20" />
+                    </div>
+                  )}
+                </div>
 
-              {/* Number */}
-              <span className="absolute left-3 top-3 z-10 rounded-full border border-white/25 bg-[var(--navy)]/30 px-2 py-1 text-[10px] font-medium tracking-wider text-white backdrop-blur-sm">
-                {project.number}
-              </span>
+                {/* Image overlay */}
+                <div className="absolute inset-0 bg-gradient-to-t from-[var(--navy)]/90 via-[var(--navy)]/25 to-transparent opacity-85 transition-opacity duration-300 group-hover:opacity-100" />
 
-              {/* Project info */}
-              <div className="absolute inset-x-3 bottom-3 z-10">
-                <p className="text-xs font-semibold leading-4 text-white sm:text-sm">
-                  {project.name}
-                </p>
+                {/* Number */}
+                <span className="absolute left-3 top-3 z-10 rounded-full border border-white/25 bg-[var(--navy)]/30 px-2 py-1 text-[10px] font-medium tracking-wider text-white backdrop-blur-sm">
+                  {project.number}
+                </span>
 
-                <div className="mt-1 flex items-center justify-between gap-2">
-                  <p className="text-[10px] text-white/70">
-                    {project.category}
+                {/* Project info */}
+                <div className="absolute inset-x-3 bottom-3 z-10">
+                  <p className="truncate text-xs font-semibold leading-4 text-white sm:text-sm">
+                    {project.name}
                   </p>
 
-                  <span className="grid size-6 place-items-center rounded-full border border-white/30 text-white transition-all duration-300 group-hover:border-white group-hover:bg-white group-hover:text-[var(--navy)]">
-                    <ArrowUpRight size={12} />
-                  </span>
+                  <div className="mt-1 flex items-center justify-between gap-2">
+                    <p className="truncate text-[10px] text-white/75">
+                      {project.category}
+                    </p>
+
+                    <span className="grid size-6 shrink-0 place-items-center rounded-full border border-white/30 text-white transition-all duration-300 group-hover:border-white group-hover:bg-white group-hover:text-[var(--navy)]">
+                      <ArrowUpRight size={12} />
+                    </span>
+                  </div>
                 </div>
-              </div>
-            </a>
-          ))}
+              </Link>
+            );
+          })}
         </div>
 
         <div className="mt-5 flex flex-wrap items-center justify-center gap-2 text-center">
@@ -274,17 +265,33 @@ export default function FooterSection() {
               Have a project, an idea, or an opportunity? Let&apos;s talk.
             </p>
 
-            <a
-              href="mailto:ashanmirofficial@gmail.com"
-              className="group mt-5 inline-flex items-center gap-3 text-sm font-medium text-white transition-colors hover:text-[var(--electric-blue)]"
-            >
-              <Mail size={16} />
-              Send me an email
-              <ArrowRight
-                size={15}
-                className="transition-transform group-hover:translate-x-1"
-              />
-            </a>
+            <div className="mt-5 flex flex-col items-start gap-3">
+              <a
+                href="mailto:ashan.work.business@gmail.com"
+                className="group inline-flex items-center gap-3 text-sm font-medium text-white transition-colors hover:text-[var(--electric-blue)]"
+              >
+                <Mail size={16} />
+                ashan.work.business@gmail.com
+                <ArrowRight
+                  size={15}
+                  className="transition-transform group-hover:translate-x-1"
+                />
+              </a>
+
+              <a
+                href="https://wa.me/923190799711"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="group inline-flex items-center gap-3 text-sm font-medium text-white/80 transition-colors hover:text-[var(--electric-blue)]"
+              >
+                <MessageCircle size={16} />
+                WhatsApp: 03190799711
+                <ArrowRight
+                  size={15}
+                  className="transition-transform group-hover:translate-x-1"
+                />
+              </a>
+            </div>
 
             <a
               href="#top"

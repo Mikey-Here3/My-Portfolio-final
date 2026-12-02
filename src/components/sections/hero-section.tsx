@@ -3,13 +3,11 @@ import {
   ArrowDownToLine,
   ArrowUpRight,
   ArrowDown,
-  Globe,
 } from "lucide-react";
 import {
   FaGithub,
   FaLinkedin,
-  FaInstagram,
-  FaYoutube,
+  FaWhatsapp,
 } from "react-icons/fa";
 
 export default function HeroSection() {
@@ -85,7 +83,7 @@ export default function HeroSection() {
 </p>
         {/* Main actions */}
         <div className="hero-actions">
-          <a href="#work" className="button-primary">
+          <a href="#projects" className="button-primary">
             View My Work
 
             <span className="button-icon">
@@ -94,10 +92,12 @@ export default function HeroSection() {
           </a>
 
           <a
-            href="mailto:ashanmirofficial@gmail.com?subject=Resume%20Request"
+            href="/Ashan-Mir-CV.pdf"
+            target="_blank"
+            rel="noopener noreferrer"
             className="button-secondary"
           >
-            Resume coming soon
+            View Resume
             <ArrowDownToLine size={18} />
           </a>
         </div>
@@ -126,34 +126,21 @@ export default function HeroSection() {
             </a>
 
             <a
-              href="https://www.instagram.com/"
-              aria-label="Instagram"
+              href="https://wa.me/923190799711"
+              aria-label="WhatsApp"
               target="_blank"
               rel="noreferrer"
             >
-              <FaInstagram />
-            </a>
-
-            <a
-              href="https://www.youtube.com/"
-              aria-label="YouTube"
-              target="_blank"
-              rel="noreferrer"
-            >
-              <FaYoutube />
-            </a>
-
-            <a href="#work" aria-label="Explore my work">
-              <Globe />
+              <FaWhatsapp />
             </a>
           </div>
         </div>
       </div>
 
-      {/* Creative feature card — top-right */}
+      {/* Creative feature card — top-right (hidden on mobile to prevent title overlap) */}
       <a
-        href="#work"
-        className="group absolute right-5 top-24 z-30 flex w-[320px] max-w-[calc(100%-2.5rem)] items-center gap-4 overflow-hidden rounded-[22px] border border-white/70 bg-[var(--background)]/90 px-4 py-3.5 text-[var(--navy)] shadow-[0_12px_35px_rgba(23,34,54,0.08)] backdrop-blur-xl transition-all duration-500 hover:-translate-y-1 hover:border-[var(--electric-blue)]/25 hover:shadow-[0_18px_45px_rgba(23,34,54,0.12)] sm:right-10 sm:top-28 md:right-14 md:top-28 lg:right-16 lg:top-32"
+        href="#projects"
+        className="group absolute right-5 top-24 z-30 hidden w-[320px] max-w-[calc(100%-2.5rem)] items-center gap-4 overflow-hidden rounded-[22px] border border-white/70 bg-[var(--background)]/90 px-4 py-3.5 text-[var(--navy)] shadow-[0_12px_35px_rgba(23,34,54,0.08)] backdrop-blur-xl transition-all duration-500 hover:-translate-y-1 hover:border-[var(--electric-blue)]/25 hover:shadow-[0_18px_45px_rgba(23,34,54,0.12)] sm:right-10 sm:top-28 md:right-14 md:top-28 md:flex lg:right-16 lg:top-32"
       >
         {/* Decorative glow */}
         <span

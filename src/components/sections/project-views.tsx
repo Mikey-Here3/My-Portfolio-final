@@ -11,6 +11,8 @@ const themes: Record<string, string> = {
   study: "from-[#dce8f8] to-[#b9c9e6]",
   kaam: "from-[#e7ddff] to-[#c8b9f2]",
   wessmaa: "from-[#d8e9e2] to-[#a8c8ba]",
+  karobarix: "from-[#fde8dc] to-[#f4b998]",
+  axis: "from-[#dce3f5] to-[#9fb3e6]",
   mir: "from-[#e5e0d5] to-[#c8bba5]",
   ikko: "from-[#e7e0f5] to-[#c6b9e5]",
   tavrixa: "from-[#d8e7df] to-[#a8c7b8]",

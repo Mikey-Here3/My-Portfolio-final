@@ -66,11 +66,11 @@ export default async function ProjectDetailPage({ params }: PageProps) {
   const LearningIcon = sectionIcons.learning;
 
   return (
-   <main
-  data-project-page
-  className="relative isolate min-h-screen overflow-hidden bg-[#f3f0e9] text-[#20201e]"
->
-  <ProjectMotion />
+    <main
+      data-project-page
+      className="relative isolate min-h-screen overflow-hidden bg-[#f3f0e9] text-[#20201e]"
+    >
+      <ProjectMotion />
       {/* TOP NAVIGATION */}
       <header className="mx-auto flex max-w-[1500px] items-center justify-between px-[var(--page-gutter)] py-6">
         <Link
@@ -168,10 +168,10 @@ export default async function ProjectDetailPage({ params }: PageProps) {
           <div className="flex flex-wrap gap-3">
             {project.liveUrl ? (
               <a
-              href={project.liveUrl}
-  target="_blank"
-  rel="noopener noreferrer"
-className="inline-flex min-h-11 items-center justify-center gap-2 rounded-full border border-[var(--border)] bg-[var(--background)] px-5 py-3 text-xs font-medium text-[var(--navy)] shadow-[0_2px_8px_rgba(23,34,54,0.04)] transition-all duration-300 hover:-translate-y-0.5 hover:border-[var(--electric-blue)] hover:bg-[var(--electric-blue)]/[0.06] hover:text-[var(--electric-blue)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--electric-blue)] focus-visible:ring-offset-2"              >
+                href={project.liveUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex min-h-11 items-center justify-center gap-2 rounded-full border border-[var(--border)] bg-[var(--background)] px-5 py-3 text-xs font-medium text-[var(--navy)] shadow-[0_2px_8px_rgba(23,34,54,0.04)] transition-all duration-300 hover:-translate-y-0.5 hover:border-[var(--electric-blue)] hover:bg-[var(--electric-blue)]/[0.06] hover:text-[var(--electric-blue)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--electric-blue)] focus-visible:ring-offset-2"              >
                 Visit Live Website
                 <ExternalLink className="size-3.5" />
               </a>

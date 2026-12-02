@@ -20,7 +20,7 @@ const interests = [
   "DIGITAL DESIGN",
   "CREATIVE CODING",
   "INTERACTIVE WEB",
-  "3D EXPERIENCES",
+  "PRODUCT INNOVATION",
 ];
 
 const exploring = [
